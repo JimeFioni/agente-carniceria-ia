@@ -1,0 +1,101 @@
+﻿ID,Categoría,Producto,Corte / Descripción,Unidad,Precio (ARS),Stock,Origen,Tipo de Envasado
+1,Pollo,Pechuga,Pechuga fresco,Kg,2736.27,11,Nacional,Filmado
+2,Pollo,Muslo,Muslo fresco,Kg,2233.63,17,Nacional,Filmado
+3,Pollo,Ala,Ala fresco,Kg,2508.58,21,Nacional,Granel
+4,Pollo,Pata,Pata fresco,Kg,2774.59,9,Nacional,Bandeja
+5,Pollo,Suprema,Suprema fresco,Kg,2267.4,9,Nacional,Filmado
+6,Pollo,Menudos,Menudos fresco,Kg,2971.49,10,Nacional,Bandeja
+7,Pollo,Pollo entero,Pollo entero fresco,Kg,3416.75,40,Nacional,Al vacío
+8,Pollo,Milanesa de pollo,Milanesa de pollo fresco,Kg,3249.87,13,Nacional,Filmado
+9,Pollo,Filet de pollo,Filet de pollo fresco,Kg,2910.72,36,Nacional,Granel
+10,Pollo,Alitas marinadas,Alitas marinadas fresco,Kg,2732.12,36,Nacional,Al vacío
+11,Pollo,Pollo trozado,Pollo trozado fresco,Kg,3065.31,6,Nacional,Granel
+12,Pollo,Corazones,Corazones fresco,Kg,2463.31,10,Nacional,Bandeja
+13,Pollo,Hígado,Hígado fresco,Kg,2574.6,10,Nacional,Granel
+14,Pollo,Cuartos traseros,Cuartos traseros fresco,Kg,2360.18,38,Nacional,Bandeja
+15,Pollo,Pechuga rellena,Pechuga rellena fresco,Kg,2333.69,26,Nacional,Bandeja
+16,Pollo,Hamburguesa de pollo,Hamburguesa de pollo fresco,Kg,3121.75,50,Nacional,Granel
+17,Pollo,Brochette de pollo,Brochette de pollo fresco,Kg,3130.23,20,Nacional,Al vacío
+18,Pollo,Pollo al spiedo,Pollo al spiedo fresco,Kg,2649.5,44,Nacional,Al vacío
+19,Pollo,Patamuslo deshuesado,Patamuslo deshuesado fresco,Kg,3026.77,30,Nacional,Granel
+20,Pollo,Carne picada de pollo,Carne picada de pollo fresco,Kg,3309.79,11,Nacional,Filmado
+21,Pollo,Pechuga grill,Pechuga grill fresco,Kg,2716.01,22,Nacional,Filmado
+22,Pollo,Tiritas de pollo,Tiritas de pollo fresco,Kg,2500.14,19,Nacional,Bandeja
+23,Pollo,Suprema napolitana,Suprema napolitana fresco,Kg,2407.01,7,Nacional,Al vacío
+24,Pollo,Milanesa rellena,Milanesa rellena fresco,Kg,2543.66,48,Nacional,Granel
+25,Pollo,Pollo ahumado,Pollo ahumado fresco,Kg,3037.54,18,Nacional,Granel
+26,Pollo,Pollo al limón,Pollo al limón fresco,Kg,3307.98,35,Nacional,Al vacío
+27,Pollo,Pollo con verduras,Pollo con verduras fresco,Kg,2584.03,11,Nacional,Al vacío
+28,Pollo,Suprema crispy,Suprema crispy fresco,Kg,2914.55,14,Nacional,Bandeja
+29,Pollo,Nuggets de pollo,Nuggets de pollo fresco,Kg,2206.9,30,Nacional,Granel
+30,Pollo,Empanado de pollo,Empanado de pollo fresco,Kg,2528.63,16,Nacional,Bandeja
+31,Cerdo,Bondiola,Bondiola fresco,Kg,3635.22,31,Nacional,Filmado
+32,Cerdo,Panceta,Panceta fresco,Kg,3564.46,36,Nacional,Bandeja
+33,Cerdo,Costillas,Costillas fresco,Kg,4747.33,9,Nacional,Granel
+34,Cerdo,Lomo,Lomo fresco,Kg,3355.83,21,Nacional,Granel
+35,Cerdo,Matambre,Matambre fresco,Kg,4778.55,26,Nacional,Bandeja
+36,Cerdo,Carré,Carré fresco,Kg,3553.47,21,Nacional,Al vacío
+37,Cerdo,Churrasquito,Churrasquito fresco,Kg,3339.19,26,Nacional,Granel
+38,Cerdo,Jamón crudo,Jamón crudo fresco,Kg,4334.11,21,Nacional,Bandeja
+39,Cerdo,Jamón cocido,Jamón cocido fresco,Kg,4317.32,23,Nacional,Filmado
+40,Cerdo,Chorizo criollo,Chorizo criollo fresco,Kg,4316.1,17,Nacional,Filmado
+41,Cerdo,Chorizo parrillero,Chorizo parrillero fresco,Kg,4752.02,46,Nacional,Granel
+42,Cerdo,Morcilla,Morcilla fresco,Kg,4125.9,48,Nacional,Granel
+43,Cerdo,Salchicha parrillera,Salchicha parrillera fresco,Kg,3578.1,40,Nacional,Granel
+44,Cerdo,Cabeza de lomo,Cabeza de lomo fresco,Kg,3590.78,9,Nacional,Bandeja
+45,Cerdo,Pata de cerdo,Pata de cerdo fresco,Kg,4613.97,7,Nacional,Filmado
+46,Cerdo,Paleta,Paleta fresco,Kg,4685.62,6,Nacional,Al vacío
+47,Cerdo,Hamburguesa de cerdo,Hamburguesa de cerdo fresco,Kg,4394.01,48,Nacional,Al vacío
+48,Cerdo,Matambre relleno,Matambre relleno fresco,Kg,4568.94,16,Nacional,Granel
+49,Cerdo,Brochette de cerdo,Brochette de cerdo fresco,Kg,4454.54,8,Nacional,Al vacío
+50,Cerdo,Costillitas BBQ,Costillitas BBQ fresco,Kg,4737.83,46,Nacional,Bandeja
+51,Cerdo,Bondiola ahumada,Bondiola ahumada fresco,Kg,3398.79,35,Nacional,Granel
+52,Cerdo,Lomo marinado,Lomo marinado fresco,Kg,3944.04,38,Nacional,Al vacío
+53,Cerdo,Panceta ahumada,Panceta ahumada fresco,Kg,3669.12,24,Nacional,Granel
+54,Cerdo,Medallón de cerdo,Medallón de cerdo fresco,Kg,3438.53,12,Nacional,Filmado
+55,Cerdo,Carré relleno,Carré relleno fresco,Kg,4461.44,32,Nacional,Al vacío
+56,Cerdo,Jamón cocido natural,Jamón cocido natural fresco,Kg,3625.29,47,Nacional,Al vacío
+57,Cerdo,Chorizo especial,Chorizo especial fresco,Kg,3672.61,45,Nacional,Bandeja
+58,Cerdo,Salchicha alemana,Salchicha alemana fresco,Kg,4316.38,18,Nacional,Bandeja
+59,Cerdo,Panceta salada,Panceta salada fresco,Kg,3417.08,14,Nacional,Bandeja
+60,Cerdo,Pata ahumada,Pata ahumada fresco,Kg,4724.94,12,Nacional,Filmado
+61,Novillo,Bife de chorizo,Bife de chorizo fresco,Kg,6523.34,31,Nacional,Filmado
+62,Novillo,Bife ancho,Bife ancho fresco,Kg,6732.31,41,Nacional,Filmado
+63,Novillo,Asado,Asado fresco,Kg,5916.89,30,Nacional,Bandeja
+64,Novillo,Lomo,Lomo fresco,Kg,5411.74,43,Nacional,Al vacío
+65,Novillo,Ojo de bife,Ojo de bife fresco,Kg,6998.93,50,Nacional,Bandeja
+66,Novillo,Nalga,Nalga fresco,Kg,6412.52,13,Nacional,Bandeja
+67,Novillo,Cuadril,Cuadril fresco,Kg,6470.41,10,Nacional,Al vacío
+68,Novillo,Tapa de asado,Tapa de asado fresco,Kg,4912.46,13,Nacional,Filmado
+69,Novillo,Matambre,Matambre fresco,Kg,6473.91,20,Nacional,Granel
+70,Novillo,Vacio,Vacio fresco,Kg,6530.46,20,Nacional,Filmado
+71,Novillo,Entraña,Entraña fresco,Kg,5369.26,16,Nacional,Filmado
+72,Novillo,Costeleta,Costeleta fresco,Kg,6836.11,39,Nacional,Bandeja
+73,Novillo,Paleta,Paleta fresco,Kg,6100.72,33,Nacional,Granel
+74,Novillo,Tortuguita,Tortuguita fresco,Kg,5322.2,46,Nacional,Al vacío
+75,Novillo,Roast beef,Roast beef fresco,Kg,4943.64,6,Nacional,Al vacío
+76,Novillo,Carne picada,Carne picada fresco,Kg,5559.32,48,Nacional,Granel
+77,Novillo,Hamburguesa de carne,Hamburguesa de carne fresco,Kg,6882.54,23,Nacional,Bandeja
+78,Novillo,Milanesa,Milanesa fresco,Kg,5869.78,45,Nacional,Al vacío
+79,Novillo,Matambre a la pizza,Matambre a la pizza fresco,Kg,5294.47,17,Nacional,Al vacío
+80,Novillo,Churrasquito,Churrasquito fresco,Kg,6358.49,44,Nacional,Bandeja
+81,Novillo,Colita de cuadril,Colita de cuadril fresco,Kg,5593.01,18,Nacional,Al vacío
+82,Novillo,Peceto,Peceto fresco,Kg,5827.56,44,Nacional,Al vacío
+83,Novillo,Garrón,Garrón fresco,Kg,6878.06,35,Nacional,Filmado
+84,Novillo,Osobuco,Osobuco fresco,Kg,5001.91,24,Nacional,Al vacío
+85,Novillo,Bola de lomo,Bola de lomo fresco,Kg,5286.84,21,Nacional,Granel
+86,Novillo,Tapa de nalga,Tapa de nalga fresco,Kg,4720.48,40,Nacional,Bandeja
+87,Novillo,Falda,Falda fresco,Kg,6360.24,32,Nacional,Granel
+88,Novillo,Riñones,Riñones fresco,Kg,5742.31,47,Nacional,Al vacío
+89,Novillo,Lengua,Lengua fresco,Kg,5930.97,27,Nacional,Filmado
+90,Novillo,Hígado,Hígado fresco,Kg,6296.92,30,Nacional,Al vacío
+91,Novillo,Medallón de carne,Medallón de carne fresco,Kg,6496.27,12,Nacional,Granel
+92,Novillo,Empanado de carne,Empanado de carne fresco,Kg,6358.92,15,Nacional,Granel
+93,Novillo,Carne para guiso,Carne para guiso fresco,Kg,5094.81,12,Nacional,Al vacío
+94,Novillo,Carne para milanesa,Carne para milanesa fresco,Kg,5375.13,43,Nacional,Al vacío
+95,Novillo,Tira de asado,Tira de asado fresco,Kg,6466.1,11,Nacional,Filmado
+96,Novillo,Bife angosto,Bife angosto fresco,Kg,6949.32,40,Nacional,Al vacío
+97,Novillo,Puchero,Puchero fresco,Kg,5857.71,9,Nacional,Bandeja
+98,Novillo,Tira ancha,Tira ancha fresco,Kg,6096.57,39,Nacional,Al vacío
+99,Novillo,Lomo grill,Lomo grill fresco,Kg,6189.33,50,Nacional,Granel
+100,Novillo,Corte premium Angus,Corte premium Angus fresco,Kg,5840.61,31,Nacional,Granel
